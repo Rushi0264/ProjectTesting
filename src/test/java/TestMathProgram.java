@@ -37,4 +37,10 @@ public class TestMathProgram {
     public void subPositiveNumber(){
         Assert.assertEquals(10,obj.subtraction(20,10));
     }
+
+    //Multiplication
+    @Test
+    public void posMultiplication(){
+        Assert.assertEquals(20,obj.multiplication(5,4));
+    }
 }
